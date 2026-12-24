@@ -19,7 +19,7 @@ spec:
       imagePullSecrets:
       - name: regcred
       containers:
-      - image: azdn949/solar-system:c335dbc6347f87fc672b9378ef022dca00bc38ee
+      - image: azdn949/solar-system:57714a0bb1bf609eac62db5c606e703e5fd6e7e1
         imagePullPolicy: Always
         name: solar-system
         ports:
